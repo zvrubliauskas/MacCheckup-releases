@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.25.2</title>
+      <pubDate>Tue, 01 Dec 2026 20:32:19 -0600</pubDate>
+      <sparkle:version>41</sparkle:version>
+      <sparkle:shortVersionString>1.25.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.25.2</h3><ul><li>Full Checkup now also covers storage, startup items, energy and heat, crashes, cables and chargers, sleep, Bluetooth audio, privacy permissions and adware.</li><li>Security and reliability improvements.</li></ul><h3>Version 1.25.1</h3><ul><li>History is easier to read: this week compared with the week before using typical values, clearer better/worse changes, one point per day with its range, your plan speed on the speed charts, and quieter change marks you can hide.</li></ul><h3>Version 1.25.0</h3><ul><li>Backups &amp; Updates: a fuller iCloud check. See whether Desktop &amp; Documents sync and Optimize Mac Storage are on, and find iCloud Drive files that are stuck, won't sync or can't upload because iCloud storage is full.</li><li>A clearer sidebar: pages are grouped by topic (Internet, Wi-Fi, Performance &amp; stability, Battery &amp; hardware, Storage &amp; backups, Security &amp; privacy and more).</li><li>Ignore findings you don't want flagged, such as a setting you changed on purpose, and stop ignoring them any time (also in Settings).</li><li>Updated components.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.25.2/MacCheckup-1.25.2.dmg" sparkle:edSignature="0gsiy1POraA+dWFutnCRIymU4yZxriwYKGlRVn71LxvjPAuZexsEeBWsywKBNkcbmFzIyc390dSKvXf93uXHAg==" length="7256456" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.25.1</title>
       <pubDate>Tue, 01 Dec 2026 19:59:39 -0600</pubDate>
       <sparkle:version>40</sparkle:version>
