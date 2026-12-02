@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.25.0</title>
+      <pubDate>Tue, 01 Dec 2026 19:40:13 -0600</pubDate>
+      <sparkle:version>39</sparkle:version>
+      <sparkle:shortVersionString>1.25.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.25.0</h3><ul><li>Backups &amp; Updates: a fuller iCloud check. See whether Desktop &amp; Documents sync and Optimize Mac Storage are on, and find iCloud Drive files that are stuck, won't sync or can't upload because iCloud storage is full.</li><li>A clearer sidebar: pages are grouped by topic (Internet, Wi-Fi, Performance &amp; stability, Battery &amp; hardware, Storage &amp; backups, Security &amp; privacy and more).</li><li>Ignore findings you don't want flagged, such as a setting you changed on purpose, and stop ignoring them any time (also in Settings).</li><li>Updated components.</li></ul><h3>Version 1.24.0</h3><ul><li>New Privacy Permissions page: see which apps can use your camera, microphone and screen, control your Mac, read all your files or see what you type.</li><li>Browser Extensions: a clear adware check at the top, with more things checked.</li></ul><h3>Version 1.23.0</h3><ul><li>Storage: new Space you can reclaim. Find old installers, app caches, Xcode files, old device backups and large or old downloads, then move what you pick to the Trash.</li><li>Home shows how much space you can reclaim.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.25.0/MacCheckup-1.25.0.dmg" sparkle:edSignature="AJ/XwwM7X9ssf5QJAfG9VHUVJO/Es8ZjBxVbVWT3lP58MpdXVBPa041/mkD5t0N3H7vYnJX45+co6sCJ806rDg==" length="7209395" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.24.0</title>
       <pubDate>Tue, 01 Dec 2026 19:13:34 -0600</pubDate>
       <sparkle:version>38</sparkle:version>
