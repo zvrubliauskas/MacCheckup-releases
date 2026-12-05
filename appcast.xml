@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.26.0</title>
+      <pubDate>Fri, 04 Dec 2026 22:02:13 -0600</pubDate>
+      <sparkle:version>42</sparkle:version>
+      <sparkle:shortVersionString>1.26.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.26.0</h3><ul><li>Trend alerts: a notification when your week is clearly worse than the one before (Wi-Fi signal, speed, latency, DNS, disk space or battery health), with a click to the page that helps. Turn them off in Connection Monitor settings.</li><li>History shows what's worse than last week at the top.</li></ul><h3>Version 1.25.2</h3><ul><li>Full Checkup now also covers storage, startup items, energy and heat, crashes, cables and chargers, sleep, Bluetooth audio, privacy permissions and adware.</li><li>Security and reliability improvements.</li></ul><h3>Version 1.25.1</h3><ul><li>History is easier to read: this week compared with the week before using typical values, clearer better/worse changes, one point per day with its range, your plan speed on the speed charts, and quieter change marks you can hide.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.26.0/MacCheckup-1.26.0.dmg" sparkle:edSignature="6q2W7fzJ7UR0OHvqTXo3pg/dcDWUKsI2xslPzsFV4ElWnYSjCBY4hxQcNbOyRQ4Esk24kSmC6mgrYGQeU8xvBw==" length="7294014" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.25.2</title>
       <pubDate>Tue, 01 Dec 2026 20:32:19 -0600</pubDate>
       <sparkle:version>41</sparkle:version>
