@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.31.0</title>
+      <pubDate>Sun, 06 Dec 2026 12:35:26 -0600</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>1.31.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.31.0</h3><ul><li>New Uninstall Apps page: remove an app together with its caches, settings, support files and login items, all moved to the Trash after a confirmation listing every item.</li><li>Sort apps by size or when you last opened them to find big apps you no longer use.</li></ul><h3>Version 1.30.0</h3><ul><li>IT dashboard: tabs for Macs, License keys and People; search and filters; click a Mac for all its scores, issues and advice; export the list as CSV; refreshes every 5 minutes.</li><li>IT dashboard: the License keys tab lists your organization's keys, shows which Mac uses each one, and copies a key or its activation link.</li><li>Macs on an IT dashboard now also send each issue's advice and which license key they use.</li></ul><h3>Version 1.29.1</h3><ul><li>IT dashboard: after 5 wrong passwords a login is locked for 24 hours; Forgot password? unlocks it.</li><li>Security and reliability improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.31.0/MacCheckup-1.31.0.dmg" sparkle:edSignature="RLWIunXFVYGwlVfW7nwTsoIUXkSfMPr7GYlosyeg/QLV20MqtwlHTHjXOrt0Is+rq9EIZTgz1t/HExK+YMDgCQ==" length="7575512" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.30.0</title>
       <pubDate>Sun, 06 Dec 2026 11:57:38 -0600</pubDate>
       <sparkle:version>48</sparkle:version>
