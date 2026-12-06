@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.28.0</title>
+      <pubDate>Sun, 06 Dec 2026 08:40:28 -0600</pubDate>
+      <sparkle:version>45</sparkle:version>
+      <sparkle:shortVersionString>1.28.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.28.0</h3><ul><li>Wi-Fi fix advisor: when Wi-Fi is weak or slow, it measures, shows what's most likely to help where you are (faster band, stronger access point, quieter channel, moving closer), then measures again to show whether it helped.</li></ul><h3>Version 1.27.0</h3><ul><li>New Fixes page under Start here: every fix in one place, with the ones that match what your checks found at the top.</li><li>The menu bar has a Fixes item that opens the new page.</li></ul><h3>Version 1.26.1</h3><ul><li>Quick Fixes in the menu bar now ask before running, like everywhere else.</li><li>Importing a settings file now shows which findings it would hide and whether it turns off update checks.</li><li>Security and reliability improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.28.0/MacCheckup-1.28.0.dmg" sparkle:edSignature="fkmu7DqDLgsTSf/zAPIFVezOpy0dHR/2ir8RfnS8ZoWy90pDiZnMfYvEcug+BGS3BKyxC/lsLTcyUf/7DThYCQ==" length="7406203" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.26.1</title>
       <pubDate>Sat, 05 Dec 2026 16:03:23 -0600</pubDate>
       <sparkle:version>43</sparkle:version>
