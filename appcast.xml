@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.29.1</title>
+      <pubDate>Sun, 06 Dec 2026 11:36:37 -0600</pubDate>
+      <sparkle:version>47</sparkle:version>
+      <sparkle:shortVersionString>1.29.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.29.1</h3><ul><li>IT dashboard: after 5 wrong passwords a login is locked for 24 hours; Forgot password? unlocks it.</li><li>Security and reliability improvements.</li></ul><h3>Version 1.29.0</h3><ul><li>IT dashboard: each person now signs in with their own email and password instead of a shared viewing key, and can reset a forgotten password by email.</li></ul><h3>Version 1.28.0</h3><ul><li>Wi-Fi fix advisor: when Wi-Fi is weak or slow, it measures, shows what's most likely to help where you are (faster band, stronger access point, quieter channel, moving closer), then measures again to show whether it helped.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.29.1/MacCheckup-1.29.1.dmg" sparkle:edSignature="Y0cxo8O1OtfxnUX2x/mVNEgqVFrAZ38IKNEgWKhgsib+7e28x67GuJZ7xaQJDoOPlMSwyX+Jqzwrh0sP8E++Dw==" length="7406637" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.28.0</title>
       <pubDate>Sun, 06 Dec 2026 08:40:28 -0600</pubDate>
       <sparkle:version>45</sparkle:version>
