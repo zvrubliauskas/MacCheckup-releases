@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.30.0</title>
+      <pubDate>Sun, 06 Dec 2026 11:57:38 -0600</pubDate>
+      <sparkle:version>48</sparkle:version>
+      <sparkle:shortVersionString>1.30.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.30.0</h3><ul><li>IT dashboard: tabs for Macs, License keys and People; search and filters; click a Mac for all its scores, issues and advice; export the list as CSV; refreshes every 5 minutes.</li><li>IT dashboard: the License keys tab lists your organization's keys, shows which Mac uses each one, and copies a key or its activation link.</li><li>Macs on an IT dashboard now also send each issue's advice and which license key they use.</li></ul><h3>Version 1.29.1</h3><ul><li>IT dashboard: after 5 wrong passwords a login is locked for 24 hours; Forgot password? unlocks it.</li><li>Security and reliability improvements.</li></ul><h3>Version 1.29.0</h3><ul><li>IT dashboard: each person now signs in with their own email and password instead of a shared viewing key, and can reset a forgotten password by email.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.30.0/MacCheckup-1.30.0.dmg" sparkle:edSignature="Gp7PI+jyvO93rf/s4AK+v2dC/vfpzdRLFNzRY7PnPjADosEqLHcLLpzB5ofKfQrOADSL1106ROoeCfHBZ0C0Dw==" length="7407933" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.29.1</title>
       <pubDate>Sun, 06 Dec 2026 11:36:37 -0600</pubDate>
       <sparkle:version>47</sparkle:version>
