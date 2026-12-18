@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.33.0</title>
+      <pubDate>Fri, 18 Dec 2026 12:18:24 -0600</pubDate>
+      <sparkle:version>51</sparkle:version>
+      <sparkle:shortVersionString>1.33.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.33.0</h3><ul><li>Uninstall Apps: new Deleted apps view finds caches, settings and support files left behind by apps you dragged to the Trash, with sizes, and moves the ones you tick to the Trash after a confirmation.</li><li>Anything that might still be in use starts unticked: recently changed files, name-only matches, and files from makers whose other software is still installed.</li></ul><h3>Version 1.32.0</h3><ul><li>Backups &amp; Updates: new Photos &amp; Messages check. See whether iCloud Photos is on, where your Photos library is, and whether Photos paused syncing because the Mac was too full.</li><li>With Full Disk Access, see how much space your Photos library and Messages take, with tips to free space when the Mac is nearly full.</li></ul><h3>Version 1.31.0</h3><ul><li>New Uninstall Apps page: remove an app together with its caches, settings, support files and login items, all moved to the Trash after a confirmation listing every item.</li><li>Sort apps by size or when you last opened them to find big apps you no longer use.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.33.0/MacCheckup-1.33.0.dmg" sparkle:edSignature="dbdDJy9R3XZhvzkHPHA+DNiI5BYgznhPBqw6V25yEv4zgSv/tPRnzu995bEtgAjj48VAT0eV0Lk/3KKb6yxgAw==" length="7728777" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.32.0</title>
       <pubDate>Mon, 07 Dec 2026 16:54:23 -0600</pubDate>
       <sparkle:version>50</sparkle:version>
