@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.36.0</title>
+      <pubDate>Wed, 23 Dec 2026 17:29:41 -0600</pubDate>
+      <sparkle:version>54</sparkle:version>
+      <sparkle:shortVersionString>1.36.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.36.0</h3><ul><li>Startup Items: new Startup time chart. See how long each startup took from signing in to a usable desktop, and whether the last one was slower than usual.</li><li>See which apps are busiest in the first 2 minutes after you sign in (when Mac Checkup starts at login).</li></ul><h3>Version 1.35.0</h3><ul><li>Performance: new check for apps that slowly eat memory. Turn it on to be told when an app keeps using more memory for hours, with how much it grew and what to do.</li><li>Off by default. Readings stay on your Mac and are deleted when you turn it off.</li></ul><h3>Version 1.34.0</h3><ul><li>Battery &amp; Backup: new Battery health trend chart, with how fast battery health is dropping and roughly when it reaches 80%, where Apple suggests a battery service.</li><li>Alerts you when battery health drops suddenly (3 points or more within a month).</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.36.0/MacCheckup-1.36.0.dmg" sparkle:edSignature="kdHcmO0P9ErD92Q+UCCjCHXZXSFRkszcR6P2GJkSapplTti0mmu1sMpcfF/UhJwZM9gWqAfZ+ViyQkgd8OuIAA==" length="7949102" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.35.0</title>
       <pubDate>Wed, 23 Dec 2026 17:07:43 -0600</pubDate>
       <sparkle:version>53</sparkle:version>
