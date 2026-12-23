@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.37.0</title>
+      <pubDate>Wed, 23 Dec 2026 17:51:51 -0600</pubDate>
+      <sparkle:version>55</sparkle:version>
+      <sparkle:shortVersionString>1.37.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.37.0</h3><ul><li>Uninstall Apps: new Intel apps tab. See which apps, background items and plug-ins stop working after macOS 27, and whether to update, replace or uninstall each one.</li><li>Backups &amp; Updates and Full Checkup also mention Intel-only software (information only).</li></ul><h3>Version 1.36.0</h3><ul><li>Startup Items: new Startup time chart. See how long each startup took from signing in to a usable desktop, and whether the last one was slower than usual.</li><li>See which apps are busiest in the first 2 minutes after you sign in (when Mac Checkup starts at login).</li></ul><h3>Version 1.35.0</h3><ul><li>Performance: new check for apps that slowly eat memory. Turn it on to be told when an app keeps using more memory for hours, with how much it grew and what to do.</li><li>Off by default. Readings stay on your Mac and are deleted when you turn it off.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.37.0/MacCheckup-1.37.0.dmg" sparkle:edSignature="fuxvWj44/bmZd9lzJ/z0OuBClmTCYxSBlQo0hBEYgxS/f00nOEp3PYrteLJj/8tr8uUQs8xTwGsMYgLgTUdQDQ==" length="8007214" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.36.0</title>
       <pubDate>Wed, 23 Dec 2026 17:29:41 -0600</pubDate>
       <sparkle:version>54</sparkle:version>
