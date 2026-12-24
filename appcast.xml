@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.38.0</title>
+      <pubDate>Wed, 23 Dec 2026 18:10:18 -0600</pubDate>
+      <sparkle:version>56</sparkle:version>
+      <sparkle:shortVersionString>1.38.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.38.0</h3><ul><li>Simpler sidebar: 12 areas instead of a long list. Each area's pages are buttons at the top. Every page is still there, and search and shortcuts work as before.</li><li>Prefer the full list? Turn on Settings → Show every page in the sidebar.</li><li>Home now starts with how your Mac is doing and what to fix first, with a button to each finding's page.</li><li>New look: softer cards, more space, and color only where something needs attention.</li><li>Fixed: the This Mac tile on Home could say "All good" when a backup had failed. It now counts backups, updates and the other Mac checks.</li><li>Pages now always open at the top.</li></ul><h3>Version 1.37.0</h3><ul><li>Uninstall Apps: new Intel apps tab. See which apps, background items and plug-ins stop working after macOS 27, and whether to update, replace or uninstall each one.</li><li>Backups &amp; Updates and Full Checkup also mention Intel-only software (information only).</li></ul><h3>Version 1.36.0</h3><ul><li>Startup Items: new Startup time chart. See how long each startup took from signing in to a usable desktop, and whether the last one was slower than usual.</li><li>See which apps are busiest in the first 2 minutes after you sign in (when Mac Checkup starts at login).</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.38.0/MacCheckup-1.38.0.dmg" sparkle:edSignature="58V2D0KpVEPSU53aSFI2XREZIvVltCGPcr0tk/LyUSj4qyO3a+4Pz0V4lvYTOD0hZ5okf+ylrhFQdPmHmphpCg==" length="8098081" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.37.0</title>
       <pubDate>Wed, 23 Dec 2026 17:51:51 -0600</pubDate>
       <sparkle:version>55</sparkle:version>
