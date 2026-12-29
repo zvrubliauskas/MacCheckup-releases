@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.40.1</title>
+      <pubDate>Mon, 28 Dec 2026 19:16:29 -0600</pubDate>
+      <sparkle:version>59</sparkle:version>
+      <sparkle:shortVersionString>1.40.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.40.1</h3><ul><li>Security and reliability improvements.</li></ul><h3>Version 1.40.0</h3><ul><li>New quick fixes for the Mac itself: turn the sound on, restart the sound system, restart the Dock, Finder or menu bar, rebuild the Spotlight index, and clear the print queue. They're on the Fixes page and in the menu bar icon, and each one asks first.</li><li>What's Wrong? has two new choices: No sound, and Search doesn't work.</li><li>Printers: a paused printer or a stuck print job now has a Fix button, and Cancel Jobs… no longer needs a password for your own jobs.</li><li>What's Wrong? now tells you before a fix what it interrupts, and asks you to try it when only you can tell whether it helped.</li></ul><h3>Version 1.39.0</h3><ul><li>New Home: cards that say how your Mac is doing in plain sentences, like "Your last backup didn't finish", with what to do and small charts for your speed, battery, startup time and connection drops.</li><li>New Today, Browse and Fix tabs at the top of the window. Browse shows every area and which ones need a look; Fix helps when something isn't working.</li><li>Prefer the sidebar? Pick it in Settings → Layout. If you had turned on the full list of pages, nothing changes for you.</li><li>Every page, check and fix is still there, and search and shortcuts work as before.</li><li>Fixed: the last lines of "What the dots mean" in the sidebar could be cut off.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.40.1/MacCheckup-1.40.1.dmg" sparkle:edSignature="5iHChLEhNKfF7Ch7aqxnO7ic0Wr3i1GCQD6iPx9iRYnF+pKWOzeJ/iADpqSr6cxVhs5J/6B9SmV5iPTwQfZ8DA==" length="8307063" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.40.0</title>
       <pubDate>Sat, 26 Dec 2026 07:51:23 -0600</pubDate>
       <sparkle:version>58</sparkle:version>
