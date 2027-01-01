@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.40.2</title>
+      <pubDate>Fri, 01 Jan 2027 10:11:16 -0600</pubDate>
+      <sparkle:version>60</sparkle:version>
+      <sparkle:shortVersionString>1.40.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.40.2</h3><ul><li>Security and reliability improvements.</li><li>Fixed: Save As… on a report could delete it if you saved it over itself, and didn't say when saving failed.</li></ul><h3>Version 1.40.1</h3><ul><li>Security and reliability improvements.</li></ul><h3>Version 1.40.0</h3><ul><li>New quick fixes for the Mac itself: turn the sound on, restart the sound system, restart the Dock, Finder or menu bar, rebuild the Spotlight index, and clear the print queue. They're on the Fixes page and in the menu bar icon, and each one asks first.</li><li>What's Wrong? has two new choices: No sound, and Search doesn't work.</li><li>Printers: a paused printer or a stuck print job now has a Fix button, and Cancel Jobs… no longer needs a password for your own jobs.</li><li>What's Wrong? now tells you before a fix what it interrupts, and asks you to try it when only you can tell whether it helped.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.40.2/MacCheckup-1.40.2.dmg" sparkle:edSignature="nputBW0wDawKTxw1rHUVgy0A6ydcjld7Pb63udpXdo0LClH/O2ty47NktVEvKfZNDH9M3KcRdKxLBN9hHAQrDw==" length="8330406" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.40.1</title>
       <pubDate>Mon, 28 Dec 2026 19:16:29 -0600</pubDate>
       <sparkle:version>59</sparkle:version>
