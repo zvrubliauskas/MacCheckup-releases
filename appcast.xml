@@ -6,6 +6,15 @@
     <description>Mac Checkup updates</description>
     <language>en</language>
     <item>
+      <title>Version 1.40.3</title>
+      <pubDate>Fri, 01 Jan 2027 18:58:08 -0600</pubDate>
+      <sparkle:version>61</sparkle:version>
+      <sparkle:shortVersionString>1.40.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<style>body{font:13px -apple-system,sans-serif;margin:0 4px}h3{margin:12px 0 4px}li{margin:3px 0}</style><h3>Version 1.40.3</h3><ul><li>Security and reliability improvements.</li></ul><h3>Version 1.40.2</h3><ul><li>Security and reliability improvements.</li><li>Fixed: Save As… on a report could delete it if you saved it over itself, and didn't say when saving failed.</li></ul><h3>Version 1.40.1</h3><ul><li>Security and reliability improvements.</li></ul>]]></description>
+      <enclosure url="https://github.com/zvrubliauskas/MacCheckup-releases/releases/download/v1.40.3/MacCheckup-1.40.3.dmg" sparkle:edSignature="gS7axLLyKhSwzILVRpAUAwb6vSyMmzl/iJdhNx+SEp9KJuVBZ71mRld02Vofc+HUoG08OKYlc/pbcjBqb+bqAQ==" length="8332795" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Version 1.40.2</title>
       <pubDate>Fri, 01 Jan 2027 10:11:16 -0600</pubDate>
       <sparkle:version>60</sparkle:version>
